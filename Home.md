@@ -123,7 +123,7 @@ gerencio-upgrade --service-name <serviceName> --docker-image <dockerImage> [opti
     <code>--gerenc-access-key</code> (alias: <code>-a</code>)
   </p>
   <p>
-    Indica a chave de acesso da aws.
+    Indica a chave de acesso.
   </p>
 </details>
 <details>
@@ -132,11 +132,11 @@ gerencio-upgrade --service-name <serviceName> --docker-image <dockerImage> [opti
     <code>--gerenc-secret-key</code> (alias: <code>-s</code>)
   </p>
   <p>
-    Indica a chave secreta da aws.
+    Indica a chave secreta.
   </p>
-</details>
+</details><br>
 
-As opções de configuração do gerenc.io e da aws podem ser informadas por variáveis de ambiente ao invés de parâmetros da linha de comando. A relação você encontra na tabela a seguir:
+As opções de configuração do gerenc.io podem ser informadas por variáveis de ambiente ao invés de parâmetros da linha de comando. A relação você encontra na tabela a seguir:
 
 |Variável de ambiente|Parâmetro relacionado|
 |------|------|
