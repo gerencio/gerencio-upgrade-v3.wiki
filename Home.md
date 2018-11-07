@@ -109,6 +109,15 @@ gerencio-upgrade --service-name <serviceName> --docker-image <dockerImage> [opti
   </p>
 </details>
 <details>
+  <summary>gerenc-compose-url</summary>
+  <p>
+    <code>--gerenc-compose-url</code> (alias: <code>-g</code>)
+  </p>
+  <p>
+    Indica a url do compose gerenc.io.
+  </p>
+</details>
+<details>
   <summary>gerenc-stack</summary>
   <p>
     <code>--gerenc-stack</code> (alias: <code>-c</code>)
