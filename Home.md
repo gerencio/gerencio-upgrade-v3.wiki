@@ -138,10 +138,10 @@ gerencio-upgrade --service-name <serviceName> --docker-image <dockerImage> [opti
 
 As opções de configuração do gerenc.io podem ser informadas por variáveis de ambiente ao invés de parâmetros da linha de comando. A relação você encontra na tabela a seguir:
 
-|Variável de ambiente|Parâmetro relacionado|
-|------|------|
-|GERENCIO_URL|--gerenc-url|
-|GERENCIO_ACCESS_KEY|--gerenc-access-key|
-|GERENCIO_SECRET_KEY|--gerenc-secret-key|
-|GERENCIO_STACK|--gerenc-stack|
-|GERENCIO_COMPOSE_URL|--gerenc-url|
+|Variável de ambiente|Parâmetro relacionado|Alias|
+|------|------|------|
+|GERENCIO_URL|--gerenc-url|-u|
+|GERENCIO_ACCESS_KEY|--gerenc-access-key|-a|
+|GERENCIO_SECRET_KEY|--gerenc-secret-key|-s|
+|GERENCIO_STACK|--gerenc-stack|-c|
+|GERENCIO_COMPOSE_URL|--gerenc-compose-url|-g|
