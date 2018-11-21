@@ -91,6 +91,15 @@ gerencio-upgrade --service-name <serviceName> --docker-image <dockerImage> [opti
   </p>
 </details>
 <details>
+  <summary>service-upgrade</summary>
+  <p>
+    <code>--service-upgrade</code> (alias: <code>-k</code>)
+  </p>
+  <p>
+    Indica o nome do serviço no gerenc.io que vai ser executado o upgrade. Normalmente é o pai dos sidekicks.
+  </p>
+</details>
+<details>
   <summary>timeout</summary>
   <p>
     <code>--timeout</code> (alias: <code>-t</code>)
