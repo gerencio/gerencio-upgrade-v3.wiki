@@ -15,9 +15,9 @@ O Gerencio Upgrade pode ser usado tanto via linha de comando quanto sendo uma bi
 Instale (de preferência globalmente):
 ```bash
 # com npm
-$ sudo npm install -g gerencio-upgrade
+$ npm install -g gerencio-upgrade
 # com yarn
-$ sudo yarn global add gerencio-upgrade
+$ yarn global add gerencio-upgrade
 ```
 
 Caso tenha instalado globalmente poderá ser usado de qualquer local com o comando:
